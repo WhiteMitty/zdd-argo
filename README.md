@@ -4,7 +4,7 @@
 ### 说明
 - 推荐用 Xray 模式搭建
 - 默认端口：443，可根据喜好修改
-- 默认优选：cmcc.vvvv.ee，可根据喜好修改
+- 默认优选：cf.3666888.xyz，可根据喜好修改
 - 临时隧道由 tmux 保持，断开 SSH 后仍可运行
 - 若 VPS 重启或重装 Argo，原临时 Argo 会失效
 - 支持 VMess / WS / TLS 与 VLESS-ENC / WS / TLS
