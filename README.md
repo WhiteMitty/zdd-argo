@@ -29,4 +29,4 @@ zargo
 ```
 选择完整卸载。
 ### License
-MIT
+[MIT](LICENSE)
